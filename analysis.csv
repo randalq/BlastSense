@@ -1,0 +1,19 @@
+session_id,day,metric,baseline,current,deviation_index,alert_level,source,acquisition,subject_id,task,sample_count,duration_s
+S0,0,motion_rms,0.438015,0.438015,1.0,Within demo band,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S0,0,motion_variability,0.153921,0.153921,1.0,Within demo band,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S0,0,motion_p95,0.662,0.662,1.0,Within demo band,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S1,1,motion_rms,0.438015,0.587885,1.342158,Large demo deviation,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S1,1,motion_variability,0.153921,0.206671,1.342714,Large demo deviation,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S1,1,motion_p95,0.662,0.891,1.345921,Large demo deviation,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S2,3,motion_rms,0.438015,0.522006,1.191754,Moderate demo deviation,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S2,3,motion_variability,0.153921,0.183171,1.190038,Moderate demo deviation,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S2,3,motion_p95,0.662,0.775,1.170695,Moderate demo deviation,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S3,7,motion_rms,0.438015,0.466221,1.064395,Within demo band,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S3,7,motion_variability,0.153921,0.163958,1.065212,Within demo band,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S3,7,motion_p95,0.662,0.681,1.028701,Within demo band,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S4,14,motion_rms,0.438015,0.435434,0.994108,Within demo band,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S4,14,motion_variability,0.153921,0.158301,1.028462,Within demo band,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S4,14,motion_p95,0.662,0.659,0.995468,Within demo band,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S5,28,motion_rms,0.438015,0.439484,1.003354,Within demo band,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S5,28,motion_variability,0.153921,0.151298,0.982964,Within demo band,sim,synthetic,SIM-001,bench_motion_demo,150,29.8
+S5,28,motion_p95,0.662,0.651,0.983384,Within demo band,sim,synthetic,SIM-001,bench_motion_demo,150,29.8

@@ -1,0 +1,2 @@
+# Standard library for Wi-Fi and offline analysis; optional USB recording:
+pyserial>=3.5,<4
